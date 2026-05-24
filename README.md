@@ -14,10 +14,10 @@
 
 ## About Me
 
-I'm a Computer Science & Design student at **SUTD** (Singapore University of Technology and Design), with a minor in AI — currently on exchange at Uppsala University, Sweden. I care about building reliable, well-designed software, from backend microservices to full-stack apps.
+I'm a Computer Science & Design student at **SUTD** (Singapore University of Technology and Design), with a minor in AI — recently completed a semester exchange at Uppsala University, Sweden. I care about building reliable, well-designed software, from backend microservices to full-stack apps.
 
 Previously:
-- 🛠️ **Software Engineer Intern @ Toppan Ecquaria** — built Spring Boot microservices for a production government system (ICA Singapore), wrote BDD tests with Cucumber, and dug through Splunk logs to squash bugs
+- 🛠️ **Software Engineer Intern @ TOPPAN Ecquaria** — built Spring Boot microservices for a production government system (ICA Singapore), wrote BDD tests with Cucumber, and dug through Splunk logs to squash bugs
 - ✈️ **Air Operations Specialist @ RSAF** — wrote tools that improved base efficiency by 30%; awarded NSF of the Year
 - 🔧 **Aerospace Engineering Intern @ ST Engineering** — aircraft maintenance, diagnostics, and energy audits
 
@@ -61,7 +61,7 @@ Previously:
 
 ## Beyond the Code
 
-When I'm not building things, I'm usually on the track — I captained the SP Track & Field team, medaled at POL-ITE Championships in the 110m hurdles, and represented Singapore in a mixed relay at the Festival of Athletics 2019. 🏃‍♂️
+When I'm not building things, I'm usually on the track — I captained the Singapore Polytechnic Track & Field team, medaled at POL-ITE Championships in the 110m hurdles, and represented Singapore in a mixed relay at the Festival of Athletics 2019. 🏃‍♂️
 
 ---
 
