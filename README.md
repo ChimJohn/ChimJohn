@@ -5,7 +5,6 @@
 **Software Engineer · CS & Design @ SUTD · Building things that work**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nicky-ho/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nickyho2001@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/nickyyyyyyyyyy_)
 [![Location](https://img.shields.io/badge/Singapore-🇸🇬-red?style=flat-square)](https://github.com/ChimJohn)
 
