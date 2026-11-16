@@ -2,7 +2,7 @@
 
 # hey, I'm Nicky 👋
 
-**Software Engineer · CS & Design @ SUTD · Building things that work**
+**Software Engineer · Final-year CS & Design @ SUTD · Building things that work**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nicky-ho/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/nickyyyyyyyyyy_)
@@ -14,12 +14,17 @@
 
 ## About Me
 
-I'm a Computer Science & Design student at **SUTD** (Singapore University of Technology and Design), with a minor in AI — recently completed a semester exchange at Uppsala University, Sweden. I care about building reliable, well-designed software, from backend microservices to full-stack apps.
+I'm a final-year Computer Science & Design student at **SUTD** (Singapore University of Technology and Design), with a minor in AI. I spent Jan – Jun 2026 on exchange at Uppsala University, Sweden. I care about building reliable, well-designed software, from backend microservices and robotics to full-stack apps.
 
-Previously:
-- 🛠️ **Software Engineer Intern @ Toppan Ecquaria** — built Spring Boot microservices for a production government system (ICA Singapore), wrote BDD tests with Cucumber, and dug through Splunk logs to squash bugs
-- ✈️ **Air Operations Specialist @ RSAF** — wrote tools that improved base efficiency by 30%; awarded NSF of the Year
-- 🔧 **Aerospace Engineering Intern @ ST Engineering** — aircraft maintenance, diagnostics, and energy audits
+**Right now:**
+- 🤖 **Capstone: Rapid Search & Rescue with RC Cars**: I own the search algorithm, obstacle avoidance and human detection, built in ROS 2 Jazzy (Python)
+- 🕯️ **[Studio 2AM](https://nickyho.vercel.app)**: my portfolio as one explorable 3D desk at 2 AM. Take a seat, the lamp switches on, and every object opens a part of my story (React Three Fiber)
+
+**Previously:**
+- 📊 **SAP Consultant Intern @ Deloitte** *(Jun – Aug 2026)*: built AI-enhanced SAP Analytics Cloud widgets for a telco client, and SAC dashboards and custom widgets on SAP Datasphere for a public-sector budgeting system
+- 🛠️ **Software Engineer Intern @ Toppan Ecquaria**: built Spring Boot microservices for a production government system, wrote BDD tests with Cucumber, and dug through Splunk logs to squash bugs
+- ✈️ **Air Operations Specialist @ RSAF**: wrote tools that improved base efficiency by 30%; awarded NSF of the Year
+- 🔧 **Aerospace Engineering Intern @ ST Engineering**: aircraft maintenance, diagnostics, and energy audits
 
 ---
 
@@ -27,7 +32,9 @@ Previously:
 
 | Project | Stack | Description |
 |---|---|---|
-| **iSmart** (ICA Singapore) | Spring Boot, Python, Kafka, IBM MQ, Docker, SQL | Built automation scripts, improved backend data access, and set up end-to-end BDD testing for a mission-critical immigration system |
+| **S04 Search & Rescue** *(capstone, ongoing)* | ROS 2 Jazzy, Python, Docker | Autonomous exploration for RC cars: frontier-based search, obstacle avoidance, and human detection for rapid search and rescue |
+| **[Studio 2AM](https://github.com/ChimJohn/threePortfolio)** | React 19, React Three Fiber, Three.js, TypeScript, Vite | 3D desk portfolio where content appears on the objects themselves: code on the monitor, medals that turn over, a playable sketchpad, a headset that plays my playlist. Phones get a separate ink-landscape site with unrolling scrolls |
+| **Government Microservices** (Toppan Ecquaria) | Spring Boot, Python, Kafka, IBM MQ, Docker, SQL | Built automation scripts, improved backend data access, and set up end-to-end BDD testing for a mission-critical government system |
 | **Bloom** | React, TypeScript, Express, MySQL, Stripe, Docker | Full-stack hotel booking platform with auth, search, reservations, and real-time availability |
 | **kNow** | Java, Firebase, Android Studio, Google Maps API | Real-time location-based social app with story lifecycle, geo-queries, and media handling |
 
@@ -60,15 +67,22 @@ Previously:
 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+![Three.js](https://img.shields.io/badge/three.js-black?style=for-the-badge&logo=three.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
+**Robotics**
+
+![ROS 2](https://img.shields.io/badge/ROS%202-%2322314E.svg?style=for-the-badge&logo=ros&logoColor=white)
 
 **Cloud & Databases**
 
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Design & Creative**
@@ -90,27 +104,29 @@ Previously:
 
 **DevOps & Version Control**
 
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
+![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 
 ---
 
 ## Education
 
-- 🎓 **BEng Computer Science & Design** — SUTD *(2023 – 2027)*
+- 🎓 **BEng Computer Science & Design (Minor in AI)**: SUTD *(2023 – 2027)*
   - SgIS Scholar · Singtel Information System Award · Ngee Ann Kongsi Bursary
-- 🌍 **Exchange Semester** — Uppsala University, Sweden *(Jan – Jun 2026)*
+- 🌍 **Exchange Semester**: Uppsala University, Sweden *(Jan – Jun 2026)*
   - Advanced Computer Architecture · ML · Human-Robot Interaction · IT Ethics
-- 🎖️ **Diploma in Electrical & Electronic Engineering** — Singapore Polytechnic
+- 🎖️ **Diploma in Electrical & Electronic Engineering**: Singapore Polytechnic
 
 ---
 
 ## Beyond the Code
 
-When I'm not building things, I'm usually on the track — I captained the SP Track & Field team, medaled at POL-ITE Championships in the 110m hurdles, and represented Singapore in a mixed relay at the Festival of Athletics 2019. 🏃‍♂️
+When I'm not building things, I'm usually on the track. I captained the SP Track & Field team, medaled at POL-ITE Championships in the 110m hurdles, and represented Singapore in a mixed relay at the Festival of Athletics 2019. 🏃‍♂️ Off the track, I also act. 🎭
 
 ---
 
